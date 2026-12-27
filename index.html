@@ -1,336 +1,520 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Rami Ebdah · Software Engineer</title>
-<meta name="description" content="Rami Ebdah, software engineer in Amman. ASP.NET Core, C#, Oracle and SQL Server.">
-<meta name="theme-color" content="#0f1715" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f7f8f6" media="(prefers-color-scheme: light)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d9461f'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%23fff'%3ERE%3C/text%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="img/rami.jpg">
 
-<!-- Social share preview (LinkedIn, WhatsApp, X). -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="Rami Ebdah · Software Engineer">
-<meta property="og:description" content="Backend and full-stack .NET engineer in Amman. C#, ASP.NET Core, Oracle and SQL Server.">
-<meta name="twitter:card" content="summary_large_image">
-<!-- TODO after deploying: replace YOUR-DOMAIN and uncomment. Previews need absolute URLs.
-<link rel="canonical" href="https://YOUR-DOMAIN/">
-<meta property="og:url" content="https://YOUR-DOMAIN/">
-<meta property="og:image" content="https://YOUR-DOMAIN/img/rami.jpg">
--->
-<script type="application/ld+json">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rami Ebdah · Software Engineer</title>
+  <meta name="description" content="Rami Ebdah, software engineer in Amman. ASP.NET Core, C#, Oracle and SQL Server.">
+  <meta name="theme-color" content="#0f1715" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f8f6" media="(prefers-color-scheme: light)">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d9461f'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%23fff'%3ERE%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="img/rami.jpg">
+
+  <!-- Social share preview (LinkedIn, WhatsApp, X). -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rami Ebdah · Software Engineer">
+  <meta property="og:description"
+    content="Backend and full-stack .NET engineer in Amman. C#, ASP.NET Core, Oracle and SQL Server.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rami-ebdah.github.io/Portfolio/">
+  <meta property="og:url" content="https://rami-ebdah.github.io/Portfolio/">
+  <meta property="og:image" content="https://rami-ebdah.github.io/Portfolio/img/rami.jpg">
+  <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Rami Ebdah","jobTitle":"Software Engineer",
  "address":{"@type":"PostalAddress","addressLocality":"Amman","addressCountry":"JO"},
  "alumniOf":"University of Jordan",
  "knowsAbout":["C#","ASP.NET Core","Entity Framework Core","Oracle PL/SQL","SQL Server","React"],
  "sameAs":["https://linkedin.com/in/rami-ebdah","https://github.com/Rami-Ebdah"]}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav">
-  <div class="nav-in">
-    <a class="logo" href="#top" aria-label="Rami Ebdah, home">
-      <span class="mark" aria-hidden="true">RE</span>
-      <span class="logo-name">Rami Ebdah</span>
-    </a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteLinks" aria-label="Open menu">
-      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
-    </button>
-    <nav class="links" id="siteLinks" aria-label="Sections">
-      <a href="#work">Work</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="kbtn" id="openPalette" type="button" aria-label="Jump to a section">Jump to <kbd class="kbd-key">Ctrl K</kbd></button>
-    <a class="btn btn-solid btn-sm" href="#contact">Let's talk</a>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="logo" href="#top" aria-label="Rami Ebdah, home">
+        <span class="mark" aria-hidden="true">RE</span>
+        <span class="logo-name">Rami Ebdah</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteLinks"
+        aria-label="Open menu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <nav class="links" id="siteLinks" aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="kbtn" id="openPalette" type="button" aria-label="Jump to a section">Jump to <kbd
+          class="kbd-key">Ctrl K</kbd></button>
+      <a class="btn btn-solid btn-sm" href="#contact">Let's talk</a>
+    </div>
+  </header>
+
+  <div class="strip">
+    <div class="strip-in">
+      <span><b>Current role</b> Associate Software Developer at OPTIMIZA</span>
+      <a class="pill" href="#contact">Open to backend and full-stack roles</a>
+    </div>
   </div>
-</header>
 
-<div class="strip">
-  <div class="strip-in">
-    <span><b>Latest role</b> Associate Software Developer at OPTIMIZA, building a national judicial case-management system</span>
-    <a class="pill" href="#contact">Open to backend and full-stack .NET roles</a>
-  </div>
-</div>
-
-<main id="main">
-  <section class="band hero" id="top">
-    <div class="hero-in">
-      <div class="hero-copy">
-        <h1>I build .NET backends that hold&nbsp;up.<span>From the API down to the database.</span></h1>
-        <p class="lead">I'm Rami, a software engineer in Amman. I build and maintain enterprise software on C#, VB.NET, ASP.NET Core, Oracle and SQL Server, and I care about code the next developer can read.</p>
-        <div class="ctas">
-          <a class="btn btn-solid" href="#work">See my work</a>
-          <a class="btn btn-line" href="Rami_Ebdah_CV.pdf" download>Download CV (PDF)</a>
-        </div>
-        <div class="stack-row" aria-label="Main stack">
-          <span>C#</span><span>ASP.NET Core</span><span>EF Core</span><span>Oracle PL/SQL</span><span>SQL Server</span><span>React</span>
-        </div>
-        <p class="loc">Amman, Jordan · GMT+3</p>
-      </div>
-
-      <figure class="portrait" id="portrait">
-        <div class="ph"><img src="img/rami.jpg" alt="Portrait of Rami Ebdah" width="402" height="402" fetchpriority="high"></div>
-        <figcaption><b>Rami Ebdah</b><span>Software Engineer · Amman</span></figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="band stats-band" aria-label="Highlights">
-    <div class="stats">
-      <div><strong>1,000+</strong><span>algorithmic problems solved on programmingadvices.com</span></div>
-      <div><strong>Finalist</strong><span>National Technology Parade 2025, with ZeroToCoder</span></div>
-      <div><strong>20+ yrs</strong><span>of legacy codebase I work across at OPTIMIZA</span></div>
-      <div><strong>18+</strong><span>courses completed with Programming Advices</span></div>
-    </div>
-  </section>
-
-
-  <section class="band" id="places">
-    <div class="wrap places">
-      <div class="ring-wrap">
-        <div class="ring" id="ring" aria-label="Logos of places I've worked. Drag to spin.">
-          <div class="ring-core"><strong>3</strong><span>places I've worked</span></div>
-          <button type="button" class="logo-dot" data-k="optimiza" data-go="#exp-optimiza"><img src="img/optimiza.jpg" alt="OPTIMIZA" width="96" height="96" loading="lazy" decoding="async"></button>
-          <button type="button" class="logo-dot" data-k="dros" data-go="#exp-dros"><img src="img/dros-jo.jpg" alt="ODROS.JO" width="96" height="96" loading="lazy" decoding="async"></button>
-          <button type="button" class="logo-dot" data-k="aaj" data-go="#exp-aaj"><img src="img/american-academy-jordan.jpg" alt="American Academy Jordan" width="96" height="96" loading="lazy" decoding="async"></button>
-        </div>
-        <p class="hint">Drag the ring to spin it. Click a logo to see the role.</p>
-      </div>
-      <div>
-        <h2>Where I've worked</h2>
-        <p class="side">From a backend internship to building a national judicial system.</p>
-        <ul class="orgs" id="orgs">
-          <li data-k="optimiza"><img src="img/optimiza.jpg" alt="" width="96" height="96" loading="lazy" decoding="async"><div><b>OPTIMIZA</b><span>Associate Software Developer · Sep 2025 – Nov 2026</span></div></li>
-          <li data-k="dros"><img src="img/dros-jo.jpg" alt="" width="96" height="96" loading="lazy" decoding="async"><div><b>ODROS.JO</b><span>Backend Developer Intern · Mar 2025 – May 2025</span></div></li>
-          <li data-k="aaj"><img src="img/american-academy-jordan.jpg" alt="" width="96" height="96" loading="lazy" decoding="async"><div><b>American Academy Jordan</b><span>BTEC IT Teacher · Amman</span></div></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="band alt" id="approach">
-    <div class="wrap two approach">
-      <div>
-        <h2>How I build</h2>
-        <p class="side">Most of my work lives in layered systems. A request starts in the UI, passes through an ASP.NET Core API and the business layer, and ends in an Oracle package or a SQL Server query. I aim for clean, maintainable code in every layer, following OOP and SOLID.</p>
-      </div>
-      <figure class="arch" aria-label="Diagram of a request travelling through the layers I work in">
-        <div class="arch-head"><i></i><i></i><i></i><span>request path · case-management</span></div>
-        <div class="req">GET /api/cases/2481/hearings</div>
-        <ol class="layers">
-          <li style="--c:var(--a3)"><b>Presentation</b><em>React front end, Windows Forms</em></li>
-          <li style="--c:var(--a1)"><b>API</b><em>ASP.NET Core Web API, JWT auth</em></li>
-          <li style="--c:var(--a2)"><b>Business</b><em>C# and VB.NET services, SOLID</em></li>
-          <li style="--c:var(--a4)"><b>Data access</b><em>EF Core, ADO.NET</em></li>
-          <li style="--c:var(--a5)"><b>Database</b><em>Oracle packages, SQL Server, SSRS</em></li>
-        </ol>
-        <div class="res">200 OK · 6 hearings</div>
-        <span class="token" aria-hidden="true"></span>
-        <figcaption>Illustrative request. The layers are the ones I work across every day.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="band" id="work">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Selected work</h2>
-        <div class="filters" role="group" aria-label="Filter projects">
-          <button type="button" class="chip on" data-f="all" aria-pressed="true">All</button>
-          <button type="button" class="chip" data-f="full" aria-pressed="false">Full-stack</button>
-          <button type="button" class="chip" data-f="desk" aria-pressed="false">Desktop and console</button>
-        </div>
-      </div>
-      <p class="count" id="count" aria-live="polite">04 projects</p>
-      <div class="cards" id="cards">
-        <article class="card big" data-f="full" style="--c:var(--a1)">
-          <div class="art"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M30 160 C 110 160, 90 60, 170 60 S 250 150, 300 120 S 360 40, 375 40" fill="none" stroke="var(--c)" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/><circle cx="30" cy="160" r="10" fill="var(--panel)" stroke="var(--c)" stroke-width="3"/><text x="30" y="190" text-anchor="middle" font-size="14" font-family="Inter,sans-serif" fill="var(--ink)">Basics</text><circle cx="170" cy="60" r="10" fill="var(--panel)" stroke="var(--c)" stroke-width="3"/><text x="170" y="90" text-anchor="middle" font-size="14" font-family="Inter,sans-serif" fill="var(--ink)">Backend</text><circle cx="300" cy="120" r="10" fill="var(--panel)" stroke="var(--c)" stroke-width="3"/><text x="300" y="150" text-anchor="middle" font-size="14" font-family="Inter,sans-serif" fill="var(--ink)">Projects</text><circle cx="375" cy="40" r="13" fill="var(--c)" stroke="var(--c)" stroke-width="3"/><text x="375" y="70" text-anchor="middle" font-size="14" font-family="Inter,sans-serif" fill="var(--ink)">Job</text></svg></div>
-          <div class="body"><div class="top"><span class="badge">Technology Parade 2025 finalist</span></div>
-          <h3>ZeroToCoder</h3>
-          <p>A web platform that guides IT students with specialization roadmaps, curated courses, a community space and a job board.</p>
-          <div class="tags"><span>React</span><span>ASP.NET Web API</span><span>Entity Framework</span><span>SQL Server</span></div>
-          <div class="card-links"><a href="https://github.com/Rami-Ebdah/ZeroToCoder" target="_blank" rel="noopener" aria-label="ZeroToCoder source code on GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Code</a><a href="https://lnkd.in/p/dtQxum3M" target="_blank" rel="noopener" aria-label="ZeroToCoder demo post on LinkedIn"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9"/></svg>Demo post</a></div></div>
-        </article>
-        <article class="card" data-f="full" style="--c:var(--a3)">
-          <div class="art"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="10" y="30" width="380" height="140" rx="8" fill="var(--ink)" opacity=".9"/><rect x="18" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="18" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="38" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="38" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="58" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="58" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="78" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="78" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="98" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="98" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="118" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="118" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="138" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="138" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="158" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="158" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="178" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="178" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="198" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="198" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="218" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="218" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="238" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="238" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="258" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="258" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="278" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="278" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="298" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="298" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="318" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="318" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="338" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="338" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="358" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="358" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="378" y="38" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="378" y="154" width="10" height="8" rx="2" fill="var(--bg)"/><rect x="22" y="56" width="64" height="88" rx="4" fill="var(--c)" opacity="1"/><path d="M46 86 l18 14 -18 14z" fill="var(--panel)" opacity="1"/><rect x="96" y="56" width="64" height="88" rx="4" fill="var(--c)" opacity="0.86"/><path d="M120 86 l18 14 -18 14z" fill="var(--panel)" opacity="0"/><rect x="170" y="56" width="64" height="88" rx="4" fill="var(--c)" opacity="0.72"/><path d="M194 86 l18 14 -18 14z" fill="var(--panel)" opacity="0"/><rect x="244" y="56" width="64" height="88" rx="4" fill="var(--c)" opacity="0.58"/><path d="M268 86 l18 14 -18 14z" fill="var(--panel)" opacity="0"/><rect x="318" y="56" width="64" height="88" rx="4" fill="var(--c)" opacity="0.43999999999999995"/><path d="M342 86 l18 14 -18 14z" fill="var(--panel)" opacity="0"/></svg></div>
-          <div class="top"><span class="badge">Full-stack</span></div>
-          <h3>Movies Time</h3>
-          <p>A movie platform for browsing, searching and discovering movies, with a React front end on an ASP.NET Core API backed by SQL Server.</p>
-          <div class="tags"><span>React</span><span>TypeScript</span><span>ASP.NET Core</span><span>SQL Server</span></div>
-          <div class="card-links"><a href="https://github.com/Rami-Ebdah/Movies-Time" target="_blank" rel="noopener" aria-label="Movies Time source code on GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Code</a><a href="https://lnkd.in/p/dcgbVWzX" target="_blank" rel="noopener" aria-label="Movies Time demo post on LinkedIn"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9"/></svg>Demo post</a></div>
-        </article>
-        <article class="card" data-f="full" style="--c:var(--a2)">
-          <div class="art"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="60" y="40" width="170" height="70" rx="16" fill="var(--c)"/><path d="M95 108 l0 24 24 -24z" fill="var(--c)"/><rect x="80" y="62" width="110" height="9" rx="4" fill="var(--panel)"/><rect x="80" y="80" width="70" height="9" rx="4" fill="var(--panel)"/><rect x="180" y="96" width="160" height="62" rx="16" fill="var(--panel)" stroke="var(--c)" stroke-width="3"/><path d="M305 156 l0 22 -22 -22z" fill="var(--c)"/><rect x="200" y="116" width="100" height="9" rx="4" fill="var(--c)" opacity=".5"/><rect x="200" y="133" width="60" height="9" rx="4" fill="var(--c)" opacity=".5"/></svg></div>
-          <div class="top"><span class="badge">Learning platform</span></div>
-          <h3>Soft Skills Academy</h3>
-          <p>A learning platform that prepares university graduates with the soft skills employers expect, built around a clean, intuitive UI and UX.</p>
-          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span></div>
-          <div class="card-links"><a href="https://github.com/Rami-Ebdah/SoftSkills-platform" target="_blank" rel="noopener" aria-label="Soft Skills Academy source code on GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Code</a><a href="https://www.linkedin.com/posts/rami-ebdah-389281299_proud-to-introduce-my-latest-project-activity-7275150637384794113-JXuN" target="_blank" rel="noopener" aria-label="Soft Skills Academy demo post on LinkedIn"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9"/></svg>Demo post</a></div>
-        </article>
-        <article class="card" data-f="desk" style="--c:var(--a4)">
-          <div class="art"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g font-family="JetBrains Mono,monospace" font-size="14" fill="var(--ink)"><rect x="40" y="26" width="320" height="148" rx="8" fill="var(--panel)" stroke="var(--line)"/><text x="58" y="54" fill="var(--c)">&gt; Bank Menu</text><text x="58" y="80">[1] Deposit</text><text x="58" y="102">[2] Withdraw</text><text x="58" y="124">[3] Balance</text><text x="220" y="80" opacity=".7">acc 1042</text><text x="220" y="102" opacity=".7">+250.00</text><text x="220" y="124" fill="var(--c)">= 1,480.00</text><rect x="58" y="140" width="10" height="18" fill="var(--c)"/></g></svg></div>
-          <div class="top"><span class="badge">Console app</span></div>
-          <h3>Bank Management System</h3>
-          <p>A console banking system with account management, deposits, withdrawals and balance inquiries, using file-based persistence.</p>
-          <div class="tags"><span>C++</span><span>OOP</span><span>File I/O</span></div>
-          <div class="card-links"><a href="https://github.com/Rami-Ebdah/Bank-Management-System" target="_blank" rel="noopener" aria-label="Bank Management System source code on GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Code</a></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="band alt" id="experience">
-    <div class="wrap two">
-      <div>
-        <h2>Experience</h2>
-        <p class="side">Full-time work on a system used by courts and prosecution offices, after a backend internship building APIs and a CRM.</p>
-      </div>
-      <ol class="timeline">
-        <li id="exp-optimiza">
-          <img class="t-logo" src="img/optimiza.jpg" alt="OPTIMIZA logo" width="48" height="48" loading="lazy" decoding="async">
-          <div class="t-meta"><span class="when">Sep 2025 – Nov 2026</span><span class="org">OPTIMIZA · Amman</span></div>
-          <h3>Associate Software Developer</h3>
-          <ul>
-            <li>Developed and maintained modules of a national judicial case-management system: court cases, hearings, prosecutor decisions, Attorney General workflows, case substitutions and in/out correspondence.</li>
-            <li>Worked across a 20+ year multi-layered codebase.</li>
-            <li>Wrote and maintained Oracle stored procedures and packages.</li>
-            <li>Built and maintained SSRS court reports, including data sources and credential configuration.</li>
-            <li>Contributed to RESTful APIs with ASP.NET Core and C#, and to React front-end features.</li>
-          </ul>
-        </li>
-        <li id="exp-dros">
-          <img class="t-logo" src="img/dros-jo.jpg" alt="ODROS.JO logo" width="48" height="48" loading="lazy" decoding="async">
-          <div class="t-meta"><span class="when">Mar 2025 – May 2025</span><span class="org">ODROS.JO · Amman</span></div>
-          <h3>Backend Developer Intern</h3>
-          <ul>
-            <li>Built RESTful Web APIs with ASP.NET Core and C#.</li>
-            <li>Designed relational database schemas and wrote SQL queries for application features.</li>
-            <li>Developed a CRM desktop application in C# with Windows Forms.</li>
-          </ul>
-        </li>
-        <li id="exp-aaj">
-          <img class="t-logo" src="img/american-academy-jordan.jpg" alt="American Academy Jordan logo" width="48" height="48" loading="lazy" decoding="async">
-          <div class="t-meta"><span class="org">American Academy Jordan · Amman</span></div>
-          <h3>BTEC IT Teacher</h3>
-          <ul>
-            <li>Taught Pearson BTEC IT subjects, including Computer Vision, Java and Image Processing, at an American academy.</li>
-            <li>Teaching in an English-language school strengthened my English communication.</li>
-          </ul>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="band" id="skills">
-    <div class="wrap">
-      <h2>Technical skills</h2>
-      <div class="skills" id="skillGrid">
-        <div class="skill"><h3>Languages</h3><div><span>C#</span><span>VB.NET</span><span>SQL</span><span>Java</span><span>JavaScript</span><span>HTML/CSS</span></div></div>
-        <div class="skill"><h3>Backend</h3><div><span>ASP.NET Core Web API</span><span>RESTful APIs</span><span>Entity Framework Core</span><span>ADO.NET</span><span>JWT</span></div></div>
-        <div class="skill"><h3>Databases</h3><div><span>SQL Server</span><span>Oracle PL/SQL procedures and packages</span><span>Database design</span></div></div>
-        <div class="skill"><h3>Frontend</h3><div><span>React</span></div></div>
-        <div class="skill"><h3>Engineering</h3><div><span>OOP</span><span>SOLID</span><span>Multi-layered architecture</span><span>Data structures and algorithms</span><span>Clean code</span></div></div>
-        <div class="skill"><h3>Tools</h3><div><span>Visual Studio</span><span>Git</span><span>SSRS</span><span>Windows Forms</span></div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band alt" id="education">
-    <div class="wrap edu">
-      <div class="edu-col">
-        <h2>Education</h2>
-        <article class="panel degree">
-          <span class="when">2021 – 2025</span>
-          <h3>B.Sc. Computer Information Systems</h3>
-          <p>University of Jordan · Grade: Very Good</p>
-        </article>
-        <h3 class="sub">Achievements</h3>
-        <ul class="ticks">
-          <li>Finalist, National Technology Parade 2025, with ZeroToCoder</li>
-          <li>Solved 1,000+ algorithmic problems on programmingadvices.com</li>
-        </ul>
-      </div>
-      <div class="edu-col">
-        <h2>Training</h2>
-        <ul class="certs">
-          <li><b>Programming Advices</b><span>18+ courses: C#, C++, OOP, Data Structures, Algorithms and Problem Solving, SQL, ADO.NET, ASP.NET Core Web API</span></li>
-          <li><b>Udemy</b><span>Clean Code, 2025</span></li>
-        </ul>
-        <h3 class="sub">Volunteering</h3>
-        <ul class="certs">
-          <li><b>Member, Social Committee</b><span>OPTIMIZA · Jan 2026 – Nov 2026. Helping make the workplace one where every employee feels valued, connected and inspired.</span></li>
-          <li><b>Field Staff, KASIT Team</b><span>University of Jordan · Aug 2022 – Dec 2022. Supported students in the faculty's largest student team through orientation, guidance and events.</span></li>
-        </ul>
-        <h3 class="sub">Languages</h3>
-        <p class="langs"><span>Arabic <em>Native</em></span><span>English <em>Advanced</em></span></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="band contact" id="contact">
-    <div class="wrap two">
-      <div>
-        <h2>Let's build something solid.</h2>
-        <img class="me-sm" src="img/rami.jpg" alt="" width="72" height="72" loading="lazy" decoding="async">
-        <p class="side">I'm happy to talk about backend or full-stack .NET roles, freelance work, or just code.</p>
-        <button type="button" class="email" id="copyEmail" data-email="ramiebdah6@gmail.com">
-          <span>ramiebdah6@gmail.com</span><small id="copyNote">Click to copy</small>
-        </button>
-        <p class="phone">Phone: <a href="tel:+962781157427">+962 78 115 7427</a></p>
-        <div class="socials">
-          <a href="https://linkedin.com/in/rami-ebdah" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/Rami-Ebdah" target="_blank" rel="noopener">GitHub</a>
-          <a href="Rami_Ebdah_CV.pdf" download>CV (PDF)</a>
-        </div>
-      </div>
-      <form class="panel form" id="form" novalidate>
-        <fieldset>
-          <legend>What is it about?</legend>
-          <div class="chips" id="topic">
-            <button type="button" class="chip on" aria-pressed="true">Full-time role</button>
-            <button type="button" class="chip" aria-pressed="false">Freelance project</button>
-            <button type="button" class="chip" aria-pressed="false">Collaboration</button>
-            <button type="button" class="chip" aria-pressed="false">Just saying hi</button>
+  <main id="main">
+    <section class="band hero" id="top">
+      <div class="hero-in">
+        <div class="hero-copy">
+          <h1>I build systems that hold&nbsp;up.<span>From the API down to the database.</span></h1>
+          <p class="lead">I'm Rami, a software engineer in Amman. I build and maintain enterprise software on C#,
+            VB.NET, ASP.NET Core, Oracle and SQL Server, and I care about code the next developer can read.</p>
+          <div class="ctas">
+            <a class="btn btn-solid" href="#work">See my work</a>
+            <a class="btn btn-line" href="Rami_Ebdah_CV.pdf" download>Download CV (PDF)</a>
           </div>
-        </fieldset>
-        <label for="f-name">Name</label>
-        <input id="f-name" name="name" autocomplete="name" required>
-        <label for="f-email">Email</label>
-        <input id="f-email" name="email" type="email" autocomplete="email" required>
-        <label for="f-msg">Message</label>
-        <textarea id="f-msg" name="message" rows="5" required></textarea>
-        <button class="btn btn-solid" type="submit">Send via email app</button>
-        <p class="form-out" id="formOut" role="status" aria-live="polite"></p>
-      </form>
+          <div class="stack-row" aria-label="Main stack">
+            <span>C#</span><span>ASP.NET Core</span><span>EF Core</span><span>Oracle PL/SQL</span><span>SQL
+              Server</span><span>React</span>
+          </div>
+          <p class="loc">Amman, Jordan · GMT+3</p>
+        </div>
+
+        <figure class="portrait" id="portrait">
+          <div class="ph"><img src="img/rami.jpg" alt="Portrait of Rami Ebdah" width="402" height="402"
+              fetchpriority="high"></div>
+          <figcaption><b>Rami Ebdah</b><span>Software Engineer · Amman</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band stats-band" aria-label="Highlights">
+      <div class="stats">
+        <div><strong>1,000+</strong><span>algorithmic problems solved on programmingadvices.com</span></div>
+        <div><strong>Finalist</strong><span>National Technology Parade 2025, with ZeroToCoder</span></div>
+        <div><strong>20+ yrs</strong><span>of legacy codebase I work across at OPTIMIZA</span></div>
+        <div><strong>18+</strong><span>courses completed with Programming Advices</span></div>
+      </div>
+    </section>
+
+
+    <section class="band" id="places">
+      <div class="wrap places">
+        <div class="ring-wrap">
+          <div class="ring" id="ring" aria-label="Logos of places I've worked. Drag to spin.">
+            <div class="ring-core"><strong>3</strong><span>places I've worked</span></div>
+            <button type="button" class="logo-dot" data-k="optimiza" data-go="#exp-optimiza"><img src="img/optimiza.jpg"
+                alt="OPTIMIZA" width="96" height="96" loading="lazy" decoding="async"></button>
+            <button type="button" class="logo-dot" data-k="dros" data-go="#exp-dros"><img src="img/dros-jo.jpg"
+                alt="ODROS.JO" width="96" height="96" loading="lazy" decoding="async"></button>
+            <button type="button" class="logo-dot" data-k="aaj" data-go="#exp-aaj"><img
+                src="img/american-academy-jordan.jpg" alt="American Academy Jordan" width="96" height="96"
+                loading="lazy" decoding="async"></button>
+          </div>
+          <p class="hint">Drag the ring to spin it. Click a logo to see the role.</p>
+        </div>
+        <div>
+          <h2>Where I've worked</h2>
+          <p class="side">From a backend internship to building a national judicial system.</p>
+          <ul class="orgs" id="orgs">
+            <li data-k="optimiza"><img src="img/optimiza.jpg" alt="" width="96" height="96" loading="lazy"
+                decoding="async">
+              <div><b>OPTIMIZA</b><span>Associate Software Developer · Sep 2025 – Present</span></div>
+            </li>
+            <li data-k="dros"><img src="img/dros-jo.jpg" alt="" width="96" height="96" loading="lazy" decoding="async">
+              <div><b>ODROS.JO</b><span>Backend Developer Intern · Mar 2025 – May 2025</span></div>
+            </li>
+            <li data-k="aaj"><img src="img/american-academy-jordan.jpg" alt="" width="96" height="96" loading="lazy"
+                decoding="async">
+              <div><b>American Academy Jordan</b><span>BTEC IT Teacher · Zarqa</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band alt" id="approach">
+      <div class="wrap two approach">
+        <div>
+          <h2>How I build</h2>
+          <p class="side">Most of my work lives in layered systems. A request starts in the UI, passes through an
+            ASP.NET Core API and the business layer, and ends in an Oracle package or a SQL Server query. I aim for
+            clean, maintainable code in every layer, following OOP and SOLID.</p>
+        </div>
+        <figure class="arch" aria-label="Diagram of a request travelling through the layers I work in">
+          <div class="arch-head"><i></i><i></i><i></i><span>request path · case-management</span></div>
+          <div class="req">GET /api/cases/2481/hearings</div>
+          <ol class="layers">
+            <li style="--c:var(--a3)"><b>Presentation</b><em>React front end, Windows Forms</em></li>
+            <li style="--c:var(--a1)"><b>API</b><em>ASP.NET Core Web API, JWT auth</em></li>
+            <li style="--c:var(--a2)"><b>Business</b><em>C# and VB.NET services, SOLID</em></li>
+            <li style="--c:var(--a4)"><b>Data access</b><em>EF Core, ADO.NET</em></li>
+            <li style="--c:var(--a5)"><b>Database</b><em>Oracle packages, SQL Server</em></li>
+          </ol>
+          <div class="res">200 OK · 6 hearings</div>
+          <span class="token" aria-hidden="true"></span>
+          <figcaption>Illustrative request. The layers are the ones I work across every day.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" id="work">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Selected work</h2>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" class="chip on" data-f="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-f="full" aria-pressed="false">Full-stack</button>
+            <button type="button" class="chip" data-f="desk" aria-pressed="false">Desktop and console</button>
+          </div>
+        </div>
+        <p class="count" id="count" aria-live="polite">04 projects</p>
+        <div class="cards" id="cards">
+          <article class="card big" data-f="full" style="--c:var(--a1)">
+            <div class="art"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                <path d="M30 160 C 110 160, 90 60, 170 60 S 250 150, 300 120 S 360 40, 375 40" fill="none"
+                  stroke="var(--c)" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round" />
+                <circle cx="30" cy="160" r="10" fill="var(--panel)" stroke="var(--c)" stroke-width="3" /><text x="30"
+                  y="190" text-anchor="middle" font-size="14" font-family="Inter,sans-serif"
+                  fill="var(--ink)">Basics</text>
+                <circle cx="170" cy="60" r="10" fill="var(--panel)" stroke="var(--c)" stroke-width="3" /><text x="170"
+                  y="90" text-anchor="middle" font-size="14" font-family="Inter,sans-serif"
+                  fill="var(--ink)">Backend</text>
+                <circle cx="300" cy="120" r="10" fill="var(--panel)" stroke="var(--c)" stroke-width="3" /><text x="300"
+                  y="150" text-anchor="middle" font-size="14" font-family="Inter,sans-serif"
+                  fill="var(--ink)">Projects</text>
+                <circle cx="375" cy="40" r="13" fill="var(--c)" stroke="var(--c)" stroke-width="3" /><text x="375"
+                  y="70" text-anchor="middle" font-size="14" font-family="Inter,sans-serif" fill="var(--ink)">Job</text>
+              </svg></div>
+            <div class="body">
+              <div class="top"><span class="badge">Technology Parade 2025 finalist</span></div>
+              <h3>ZeroToCoder</h3>
+              <p>A web platform that guides IT students with specialization roadmaps, curated courses, a community space
+                and a job board.</p>
+              <div class="tags"><span>React</span><span>ASP.NET Web API</span><span>Entity Framework</span><span>SQL
+                  Server</span></div>
+              <div class="card-links"><a href="https://github.com/Rami-Ebdah/ZeroToCoder" target="_blank" rel="noopener"
+                  aria-label="ZeroToCoder source code on GitHub"><svg viewBox="0 0 16 16" width="16" height="16"
+                    aria-hidden="true">
+                    <path fill="currentColor"
+                      d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z" />
+                  </svg>Code</a><a href="https://lnkd.in/p/dtQxum3M" target="_blank" rel="noopener"
+                  aria-label="ZeroToCoder demo post on LinkedIn"><svg viewBox="0 0 16 16" width="14" height="14"
+                    aria-hidden="true">
+                    <path fill="none" stroke="currentColor" stroke-width="1.6" d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9" />
+                  </svg>Demo post</a></div>
+            </div>
+          </article>
+          <article class="card" data-f="full" style="--c:var(--a3)">
+            <div class="art"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                <rect x="10" y="30" width="380" height="140" rx="8" fill="var(--ink)" opacity=".9" />
+                <rect x="18" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="18" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="38" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="38" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="58" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="58" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="78" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="78" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="98" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="98" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="118" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="118" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="138" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="138" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="158" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="158" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="178" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="178" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="198" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="198" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="218" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="218" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="238" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="238" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="258" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="258" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="278" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="278" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="298" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="298" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="318" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="318" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="338" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="338" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="358" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="358" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="378" y="38" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="378" y="154" width="10" height="8" rx="2" fill="var(--bg)" />
+                <rect x="22" y="56" width="64" height="88" rx="4" fill="var(--c)" opacity="1" />
+                <path d="M46 86 l18 14 -18 14z" fill="var(--panel)" opacity="1" />
+                <rect x="96" y="56" width="64" height="88" rx="4" fill="var(--c)" opacity="0.86" />
+                <path d="M120 86 l18 14 -18 14z" fill="var(--panel)" opacity="0" />
+                <rect x="170" y="56" width="64" height="88" rx="4" fill="var(--c)" opacity="0.72" />
+                <path d="M194 86 l18 14 -18 14z" fill="var(--panel)" opacity="0" />
+                <rect x="244" y="56" width="64" height="88" rx="4" fill="var(--c)" opacity="0.58" />
+                <path d="M268 86 l18 14 -18 14z" fill="var(--panel)" opacity="0" />
+                <rect x="318" y="56" width="64" height="88" rx="4" fill="var(--c)" opacity="0.43999999999999995" />
+                <path d="M342 86 l18 14 -18 14z" fill="var(--panel)" opacity="0" />
+              </svg></div>
+            <div class="top"><span class="badge">Full-stack</span></div>
+            <h3>Movies Time</h3>
+            <p>A movie platform for browsing, searching and discovering movies, with a React front end on an ASP.NET
+              Core API backed by SQL Server.</p>
+            <div class="tags"><span>React</span><span>TypeScript</span><span>ASP.NET Core</span><span>SQL Server</span>
+            </div>
+            <div class="card-links"><a href="https://github.com/Rami-Ebdah/Movies-Time" target="_blank" rel="noopener"
+                aria-label="Movies Time source code on GitHub"><svg viewBox="0 0 16 16" width="16" height="16"
+                  aria-hidden="true">
+                  <path fill="currentColor"
+                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z" />
+                </svg>Code</a><a href="https://lnkd.in/p/dcgbVWzX" target="_blank" rel="noopener"
+                aria-label="Movies Time demo post on LinkedIn"><svg viewBox="0 0 16 16" width="14" height="14"
+                  aria-hidden="true">
+                  <path fill="none" stroke="currentColor" stroke-width="1.6" d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9" />
+                </svg>Demo post</a></div>
+          </article>
+          <article class="card" data-f="full" style="--c:var(--a2)">
+            <div class="art"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                <rect x="60" y="40" width="170" height="70" rx="16" fill="var(--c)" />
+                <path d="M95 108 l0 24 24 -24z" fill="var(--c)" />
+                <rect x="80" y="62" width="110" height="9" rx="4" fill="var(--panel)" />
+                <rect x="80" y="80" width="70" height="9" rx="4" fill="var(--panel)" />
+                <rect x="180" y="96" width="160" height="62" rx="16" fill="var(--panel)" stroke="var(--c)"
+                  stroke-width="3" />
+                <path d="M305 156 l0 22 -22 -22z" fill="var(--c)" />
+                <rect x="200" y="116" width="100" height="9" rx="4" fill="var(--c)" opacity=".5" />
+                <rect x="200" y="133" width="60" height="9" rx="4" fill="var(--c)" opacity=".5" />
+              </svg></div>
+            <div class="top"><span class="badge">Learning platform</span></div>
+            <h3>Soft Skills Academy</h3>
+            <p>A learning platform that prepares university graduates with the soft skills employers expect, built
+              around a clean, intuitive UI and UX.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span></div>
+            <div class="card-links"><a href="https://github.com/Rami-Ebdah/SoftSkills-platform" target="_blank"
+                rel="noopener" aria-label="Soft Skills Academy source code on GitHub"><svg viewBox="0 0 16 16"
+                  width="16" height="16" aria-hidden="true">
+                  <path fill="currentColor"
+                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z" />
+                </svg>Code</a><a
+                href="https://www.linkedin.com/posts/rami-ebdah-389281299_proud-to-introduce-my-latest-project-activity-7275150637384794113-JXuN"
+                target="_blank" rel="noopener" aria-label="Soft Skills Academy demo post on LinkedIn"><svg
+                  viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                  <path fill="none" stroke="currentColor" stroke-width="1.6" d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9" />
+                </svg>Demo post</a></div>
+          </article>
+          <article class="card" data-f="desk" style="--c:var(--a4)">
+            <div class="art"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                <g font-family="JetBrains Mono,monospace" font-size="14" fill="var(--ink)">
+                  <rect x="40" y="26" width="320" height="148" rx="8" fill="var(--panel)" stroke="var(--line)" /><text
+                    x="58" y="54" fill="var(--c)">&gt; Bank Menu</text><text x="58" y="80">[1] Deposit</text><text
+                    x="58" y="102">[2] Withdraw</text><text x="58" y="124">[3] Balance</text><text x="220" y="80"
+                    opacity=".7">acc 1042</text><text x="220" y="102" opacity=".7">+250.00</text><text x="220" y="124"
+                    fill="var(--c)">= 1,480.00</text>
+                  <rect x="58" y="140" width="10" height="18" fill="var(--c)" />
+                </g>
+              </svg></div>
+            <div class="top"><span class="badge">Console app</span></div>
+            <h3>Bank Management System</h3>
+            <p>A console banking system with account management, deposits, withdrawals and balance inquiries, using
+              file-based persistence.</p>
+            <div class="tags"><span>C++</span><span>OOP</span><span>File I/O</span></div>
+            <div class="card-links"><a href="https://github.com/Rami-Ebdah/Bank-Management-System" target="_blank"
+                rel="noopener" aria-label="Bank Management System source code on GitHub"><svg viewBox="0 0 16 16"
+                  width="16" height="16" aria-hidden="true">
+                  <path fill="currentColor"
+                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z" />
+                </svg>Code</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band alt" id="experience">
+      <div class="wrap two">
+        <div>
+          <h2>Experience</h2>
+          <p class="side">Full-time work on a system used by courts and prosecution offices, after a backend internship
+            building APIs and a CRM.</p>
+        </div>
+        <ol class="timeline">
+          <li id="exp-optimiza">
+            <img class="t-logo" src="img/optimiza.jpg" alt="OPTIMIZA logo" width="48" height="48" loading="lazy"
+              decoding="async">
+            <div class="t-meta"><span class="when">Sep 2025 – Present</span><span class="org">OPTIMIZA · Amman</span>
+            </div>
+            <h3>Associate Software Developer</h3>
+            <ul>
+              <li>Developed and maintained modules of a national judicial case-management system used by courts and
+                prosecution offices: court cases, hearings, prosecutor decisions, Attorney General workflows, case substitutions and in/out correspondence.</li>
+              <li>Worked across a 20+ year multi-layered codebase.</li>
+              <li>Wrote and maintained Oracle stored procedures and packages.</li>
+              <li>Built and maintained SSRS court reports, including data sources and credential configuration.</li>
+              <li>Contributed to RESTful APIs with ASP.NET Core and C#, and to React front-end features.</li>
+            </ul>
+          </li>
+          <li id="exp-dros">
+            <img class="t-logo" src="img/dros-jo.jpg" alt="ODROS.JO logo" width="48" height="48" loading="lazy"
+              decoding="async">
+            <div class="t-meta"><span class="when">Mar 2025 – May 2025</span><span class="org">ODROS.JO · Amman</span>
+            </div>
+            <h3>Backend Developer Intern</h3>
+            <ul>
+              <li>Built RESTful Web APIs with ASP.NET Core and C#.</li>
+              <li>Designed relational database schemas and wrote SQL queries for application features.</li>
+              <li>Developed a CRM desktop application in C# with Windows Forms.</li>
+            </ul>
+          </li>
+          <li id="exp-aaj">
+            <img class="t-logo" src="img/american-academy-jordan.jpg" alt="American Academy Jordan logo" width="48"
+              height="48" loading="lazy" decoding="async">
+            <div class="t-meta"><span class="org">American Academy Jordan · Zarqa</span></div>
+            <h3>BTEC IT Teacher</h3>
+            <ul>
+              <li>Taught Pearson BTEC IT subjects, including Computer Vision, Java and Image Processing, at an American
+                academy.</li>
+              <li>Teaching in an English-language school strengthened my English communication.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" id="skills">
+      <div class="wrap">
+        <h2>Technical skills</h2>
+        <div class="skills" id="skillGrid">
+          <div class="skill">
+            <h3>Languages</h3>
+            <div>
+              <span>C#</span><span>VB.NET</span><span>SQL</span><span>Java</span><span>JavaScript</span><span>HTML/CSS</span>
+            </div>
+          </div>
+          <div class="skill">
+            <h3>Backend</h3>
+            <div><span>ASP.NET Core Web API</span><span>RESTful APIs</span><span>Entity Framework
+                Core</span><span>ADO.NET</span><span>JWT</span></div>
+          </div>
+          <div class="skill">
+            <h3>Databases</h3>
+            <div><span>SQL Server</span><span>Oracle PL/SQL procedures and packages</span><span>Database design</span>
+            </div>
+          </div>
+          <div class="skill">
+            <h3>Frontend</h3>
+            <div><span>React</span></div>
+          </div>
+          <div class="skill">
+            <h3>Engineering</h3>
+            <div><span>OOP</span><span>SOLID</span><span>Multi-layered architecture</span><span>Data structures and
+                algorithms</span><span>Clean code</span></div>
+          </div>
+          <div class="skill">
+            <h3>Tools</h3>
+            <div><span>Visual Studio</span><span>Git</span><span>SSRS</span><span>Windows Forms</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band alt" id="education">
+      <div class="wrap edu">
+        <div class="edu-col">
+          <h2>Education</h2>
+          <article class="panel degree">
+            <span class="when">2021 – 2025</span>
+            <h3>B.Sc. Computer Information Systems</h3>
+            <p>University of Jordan · Grade: Very Good</p>
+          </article>
+          <h3 class="sub">Achievements</h3>
+          <ul class="ticks">
+            <li>Finalist, National Technology Parade 2025, with ZeroToCoder</li>
+            <li>Solved 1,000+ algorithmic problems on programmingadvices.com</li>
+          </ul>
+        </div>
+        <div class="edu-col">
+          <h2>Training</h2>
+          <ul class="certs">
+            <li><b>Programming Advices</b><span>18+ courses: C#, C++, OOP, Data Structures, Algorithms and Problem
+                Solving, SQL, ADO.NET, ASP.NET Core Web API</span></li>
+            <li><b>Udemy</b><span>Clean Code, 2025</span></li>
+            <li><b>AWS Academy</b><span>AWS Cloud Foundations, 2025</span></li>
+          </ul>
+          <h3 class="sub">Volunteering</h3>
+          <ul class="certs">
+            <li><b>Member, Social Committee</b><span>OPTIMIZA · Jan 2026 – Nov 2026. Helping make the workplace one
+                where every employee feels valued, connected and inspired.</span></li>
+            <li><b>Field Staff, KASIT Team</b><span>University of Jordan · Aug 2022 – Dec 2022. Supported students in
+                the faculty's largest student team through orientation, guidance and events.</span></li>
+          </ul>
+          <h3 class="sub">Languages</h3>
+          <p class="langs"><span>Arabic <em>Native</em></span><span>English <em>Advanced</em></span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band contact" id="contact">
+      <div class="wrap two">
+        <div>
+          <h2>Let's build something solid.</h2>
+          <img class="me-sm" src="img/rami.jpg" alt="" width="72" height="72" loading="lazy" decoding="async">
+          <p class="side">I'm happy to talk about backend or full-stack .NET roles, freelance work, or just code.</p>
+          <button type="button" class="email" id="copyEmail" data-email="ramiebdah6@gmail.com">
+            <span>ramiebdah6@gmail.com</span><small id="copyNote">Click to copy</small>
+          </button>
+          <p class="phone">Phone: <a href="tel:+962781157427">+962 78 115 7427</a></p>
+          <div class="socials">
+            <a href="https://linkedin.com/in/rami-ebdah" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/Rami-Ebdah" target="_blank" rel="noopener">GitHub</a>
+            <a href="Rami_Ebdah_CV.pdf" download>CV (PDF)</a>
+          </div>
+        </div>
+        <form class="panel form" id="form" novalidate>
+          <fieldset>
+            <legend>What is it about?</legend>
+            <div class="chips" id="topic">
+              <button type="button" class="chip on" aria-pressed="true">Full-time role</button>
+              <button type="button" class="chip" aria-pressed="false">Freelance project</button>
+              <button type="button" class="chip" aria-pressed="false">Collaboration</button>
+              <button type="button" class="chip" aria-pressed="false">Just saying hi</button>
+            </div>
+          </fieldset>
+          <label for="f-name">Name</label>
+          <input id="f-name" name="name" autocomplete="name" required>
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+          <label for="f-msg">Message</label>
+          <textarea id="f-msg" name="message" rows="5" required></textarea>
+          <button class="btn btn-solid" type="submit">Send via email app</button>
+          <p class="form-out" id="formOut" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="band foot">
+    <div class="wrap foot-in">
+      <span>© 2026 Rami Ebdah</span>
+      <span class="foot-kbd">Press <kbd class="kbd-key">Ctrl K</kbd> anywhere to jump to a section</span>
     </div>
-  </section>
-</main>
+  </footer>
 
-<footer class="band foot">
-  <div class="wrap foot-in">
-    <span>© 2026 Rami Ebdah</span>
-    <span class="foot-kbd">Press <kbd class="kbd-key">Ctrl K</kbd> anywhere to jump to a section</span>
+  <div class="palette" id="palette" hidden>
+    <div class="pal-box" role="dialog" aria-modal="true" aria-label="Jump to a section">
+      <input id="palInput" placeholder="Jump to…" autocomplete="off" aria-label="Search sections" role="combobox"
+        aria-expanded="true" aria-controls="palList" aria-autocomplete="list">
+      <ul id="palList" role="listbox" aria-label="Sections"></ul>
+    </div>
   </div>
-</footer>
 
-<div class="palette" id="palette" hidden>
-  <div class="pal-box" role="dialog" aria-modal="true" aria-label="Jump to a section">
-    <input id="palInput" placeholder="Jump to…" autocomplete="off" aria-label="Search sections" role="combobox" aria-expanded="true" aria-controls="palList" aria-autocomplete="list">
-    <ul id="palList" role="listbox" aria-label="Sections"></ul>
-  </div>
-</div>
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>
